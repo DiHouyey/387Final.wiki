@@ -1,0 +1,1 @@
+At the beginning of this project, I tried to use the car of my group project. However the car was using by one of my teammate who only uses car as his final project. So I decided to use two motors to make a fake car instead of letting him set up sensors on motors. 
