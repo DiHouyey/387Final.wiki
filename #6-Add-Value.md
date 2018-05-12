@@ -1,1 +1,1 @@
-All of these code were typed by my self. The receiver code contains parts of my midterm projects which is only share the same pins for motors. Other code was based on the tutor code and asking by TA.
+All of these code were typed by my self. The receiver code contains parts of my midterm projects which is only share the same pins for motors. Other code was based on the tutor code and asking from TA.
